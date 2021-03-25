@@ -31,5 +31,5 @@ Complexity of the dish - сложность.
  2. Реализовать удобный графический интерфейс
  3. Реализовать фильтрацию рецептов по определённым признакам
 ## Архитектура проекта
-![](https://www.google.com/imgres?imgurl=https://miro.medium.com/max/778/1*TuWeZzR14MmB-RBbjtZl-A.png&imgrefurl=https://medium.com/@anshul.vyas380/model-view-presenter-b7ece803203c&tbnid=guEj-U8-RQWqIM&vet=1&docid=nef-ZOf-jmoLFM&w=778&h=682&source=sh/x/im)
+![](https://miro.medium.com/max/2400/1*TuWeZzR14MmB-RBbjtZl-A.png)
 
